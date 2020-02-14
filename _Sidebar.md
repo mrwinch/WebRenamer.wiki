@@ -1,1 +1,2 @@
 ### User interface
+* [Main window]
