@@ -1,2 +1,2 @@
-### User interface
-* [Main window]
+**User interface**
+* [Main window](https://github.com/mrwinch/WebRenamer/wiki/Main-window)
