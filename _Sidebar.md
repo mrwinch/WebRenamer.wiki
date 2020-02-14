@@ -1,3 +1,5 @@
+## **[Home](https://github.com/mrwinch/WebRenamer/wiki)**
+
 **User interface**
 * [Main window](https://github.com/mrwinch/WebRenamer/wiki/Main-window)
 
