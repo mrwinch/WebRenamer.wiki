@@ -1,3 +1,5 @@
 ## Introduction
 
-WebRenamer work 
+WebRenamer works using source of data: a source of data is a server where find necessary information in order to rename a file following user indication.
+
+In this version (1.0), WebRenamer can obtain information only from server that use API with this purpose: information to retrieve data, are stored in a file called _'Grabber.xml'_
