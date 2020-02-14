@@ -3,4 +3,4 @@
 
 
 **Source of data**
-** [Introduction](https://github.com/mrwinch/WebRenamer/wiki/Main-window)
+* [Introduction](https://github.com/mrwinch/WebRenamer/wiki/Source-data:-introduction)
