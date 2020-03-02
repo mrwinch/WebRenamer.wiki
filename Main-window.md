@@ -19,4 +19,18 @@ In both mode, software will show the same buttons: this buttons are enabled/disa
 |![Exit](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Exit_64x64.png)|Exit software|
 
 
+***
+
+## How it works?
+Well, after some words on the main window, the question is: how can I rename my files? You have two way to do it:
+* selecting them in other software and dragging them in main window
+* opening a directory or selecting same files
+
+After executed one of this operation, you will move to the rename grid where the software will do his work
+
+|![Rename grid](https://github.com/mrwinch/WebRenamer/blob/master/Images/RenanmeTest.png)|
+|---|
+|**Rename grid**|
+
+
 
