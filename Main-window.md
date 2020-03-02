@@ -6,5 +6,15 @@ In Film mode, WebRenamer will search and rename files that contain movies. The m
 |---|---|
 |![TV Show](https://github.com/mrwinch/WebRenamer/blob/master/Images/TVShowMode.png)|![Film](https://github.com/mrwinch/WebRenamer/blob/master/Images/FilmMode.png)|
 
-![Test](https://github.com/mrwinch/WebRenamer/blob/master/Images/WebRenamer_150x150.png)
+
+In both mode, software will show the same buttons: this buttons are enabled/disabled depending on the task executed. Below, you will find the buttons and their function
+|Button|Function|
+|---|---|
+|![New scan](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/NewScan_64x64.png)|Prepare software for a new scan|
+|![Scan directory](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/OpenDir_64x64.png)|Open a directory and scan for all compatible files inside it|
+|![Scan files](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/OpenFiles_64x64.png)|Open a dialog in which choose some files to rename|
+|![Rename all files](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Rename_64x64.png)|Rename all the files following indication in grid|
+
+
+
 
