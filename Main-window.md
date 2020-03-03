@@ -50,9 +50,9 @@ Software pass several step in order to rename a file: this step is showed using 
 |![Error](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|An error is occured during file renaming|
 |![Ok](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Renaming process completed successfully|
 |![Wait](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Renaming process in execution|
-|![Question](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Retrieving information from server|
+|![Question](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Retrieving information from server (data ID)|
 |![Undo](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|The original file name has been restored|
-|![Execute](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Renaming operation executed|
+|![Execute](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|~~Renaming operation executed~~|
 |![Attention](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|There's another file with the same name: the software will not rename the source file|
 
 
