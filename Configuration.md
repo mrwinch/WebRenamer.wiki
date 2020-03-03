@@ -1,2 +1,2 @@
 This section will explain the configuration window: to open this window, you have to click the button in main window (see [configuration button](https://github.com/mrwinch/WebRenamer/wiki/main-window#main-window-buttons)).
-Configuration dialog, will open in general setting page
+Configuration dialog, will open in general setting page (see [general settings](https://github.com/mrwinch/WebRenamer/wiki/general-settings))
