@@ -28,11 +28,23 @@ After that, you can rename your files. You have two way to do it:
 * selecting them in other software and dragging them in main window
 * opening a directory or selecting same files
 
-After executed one of this operation, you will move to the rename grid where the software will do his work
+After executed one of this operation, you will move to the rename grid where the software will do its work
 
 |![Rename grid](https://github.com/mrwinch/WebRenamer/blob/master/Images/RenanmeTest.png)|
 |---|
 |**Rename grid**|
 
+As you can see, this grid will show some column: each column has a meaning
 
+* source file: show the file you move or choose to rename
+* check box column: this column is used to select a file. When a box is checked, the row with the box is selected
+* image/status column: this column show an icon for the status of renaming process about this row (for more details see [Icon status](#icon-status-for-files))
+* renamed file: show the final name for the file
+
+
+## Icon status for files
+Software pass several step in order to rename a file: this step is showed using an icon in the file row. Below, you will find the possible icons and an explanation about them
+
+|Icon|Meaning
+|---|---|
 
