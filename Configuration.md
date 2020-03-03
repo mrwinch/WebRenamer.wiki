@@ -1,1 +1,1 @@
-aaa
+This section will explain the configuration window:
