@@ -14,7 +14,7 @@ In both mode, software will show the same buttons: this buttons are enabled/disa
 |![Scan directory](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/OpenDir_64x64.png)|Open a directory and scan for all compatible files inside it|
 |![Scan files](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/OpenFiles_64x64.png)|Open a dialog in which choose some files to rename|
 |![Rename all files](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Rename_64x64.png)|Rename all the files following indication in grid|
-|![Configuration](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Conf_64x64.png)|Open the configuration window (see [Configuration](https://github.com/mrwinch/WebRenamer/wiki/Configuration)|
+|![Configuration](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Conf_64x64.png)|Open the configuration window (see [Configuration](https://github.com/mrwinch/WebRenamer/wiki/Configuration))|
 |![Credits](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Info_64x64.png)|Open the information/credits window|
 |![Exit](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Exit_64x64.png)|Exit software|
 
