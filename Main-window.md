@@ -22,7 +22,9 @@ In both mode, software will show the same buttons: this buttons are enabled/disa
 ***
 
 ## How it works?
-Well, after some words on the main window, the question is: how can I rename my files? You have two way to do it:
+Well, after some words on the main window, the question is: how can I rename my files? First of all, you have to decide if you want to rename a TV show or a film and set WebRenamer in the right mode: to do this, you have only to click on the big icon on the right bottom corner to switch from a mode to the other.
+
+After that, you can rename your files. You have two way to do it:
 * selecting them in other software and dragging them in main window
 * opening a directory or selecting same files
 
