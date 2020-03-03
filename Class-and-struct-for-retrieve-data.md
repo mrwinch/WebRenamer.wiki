@@ -1,2 +1,2 @@
 Ero
-[Main](main_window.md)
+[Main window](https://github.com/mrwinch/WebRenamer/wiki/Main-window#how-it-works)
