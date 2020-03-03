@@ -1,2 +1,4 @@
 This section will explain the configuration window: to open this window, you have to click the button in main window (see [configuration button](https://github.com/mrwinch/WebRenamer/wiki/main-window#main-window-buttons)).
-Configuration dialog, will open in general setting page (see [general settings](https://github.com/mrwinch/WebRenamer/wiki/general-settings))
+Configuration dialog, will open in general setting page (see [general settings](https://github.com/mrwinch/WebRenamer/wiki/general-settings)). Left side of the window, show a tree with all selectable page of configuration: selecting a new item of this tree, will show a different panel of option. Actual panel, is showed in the upper side of the window.
+You can make all the changes you want: they take effect only if you push the "Ok" button on the right side. If you press "Cancel", you will discard all changes made.
+Refer to the single page to have an explanation of the element you can change in this window.
