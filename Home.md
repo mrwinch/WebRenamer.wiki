@@ -1,4 +1,4 @@
-![WebRenamer Logo](https://github.com/mrwinch/WebRenamer/blob/master/Images/WebRenamer_Github.png)
+![WebRenamer Logo](https://github.com/mrwinch/WebRenamer/blob/master/Images/logo_1280.png)
 
 # Information
 WebRenamer is a software created to rename files using internet resources: the software will connect to one or more server to retrieve information regarding a files and rename it following user specification.
