@@ -50,12 +50,12 @@ Software pass several step in order to rename a file: this step is showed using 
 
 |Icon|Meaning
 |:---:|---|
-|![Error](./Images/GUI/Attention.png)|An error is occured during file renaming|
-|![Ok](./Images/GUI/Attention.png)|Renaming process completed successfully|
-|![Wait](./Images/GUI/Attention.png)|Renaming process in execution|
-|![Question](./Images/GUI/Attention.png)|Retrieving information from server (data ID)|
-|![Undo](./Images/GUI/Attention.png)|The original file name has been restored|
-|![Execute](./Images/GUI/Attention.png)|~~Renaming operation executed~~|
+|![Error](./Images/GUI/Error.png)|An error is occured during file renaming|
+|![Ok](./Images/GUI/Ok.png)|Renaming process completed successfully|
+|![Wait](./Images/GUI/Pause.png)|Renaming process in execution|
+|![Question](./Images/GUI/Question.png)|Retrieving information from server (data ID)|
+|![Undo](./Images/GUI/Undo.png)|The original file name has been restored|
+|![Execute](./Images/GUI/Play.png)|~~Renaming operation executed~~|
 |![Attention](./Images/GUI/Attention.png)|There's another file with the same name: the software will not rename the source file|
 
 
