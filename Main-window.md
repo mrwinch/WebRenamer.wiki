@@ -13,13 +13,13 @@ In both mode, software will show the same buttons: this buttons are enabled/disa
 Below, you will find the buttons and their function
 |Button|Function|
 |---|---|
-|![New scan](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/NewScan_64x64.png)|Prepare software for a new scan|
-|![Scan directory](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/OpenDir_64x64.png)|Open a directory and scan for all compatible files inside it|
-|![Scan files](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/OpenFiles_64x64.png)|Open a dialog in which choose some files to rename|
-|![Rename all files](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Rename_64x64.png)|Rename all the files following indication in grid|
-|![Configuration](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Conf_64x64.png)|Open the configuration window (see [Configuration](https://github.com/mrwinch/WebRenamer/wiki/Configuration))|
-|![Credits](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Info_64x64.png)|Open the information/credits window|
-|![Exit](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Exit_64x64.png)|Exit software|
+|![New scan](./Images/GUI/NewScan_64x64.png)|Prepare software for a new scan|
+|![Scan directory](./Images/GUI/OpenDir_64x64.png)|Open a directory and scan for all compatible files inside it|
+|![Scan files](./Images/GUI/OpenFiles_64x64.png)|Open a dialog in which choose some files to rename|
+|![Rename all files](./Images/GUI/Rename_64x64.png)|Rename all the files following indication in grid|
+|![Configuration](./Images/GUI/Conf_64x64.png)|Open the configuration window (see [Configuration](https://github.com/mrwinch/WebRenamer/wiki/Configuration))|
+|![Credits](./Images/GUI/Info_64x64.png)|Open the information/credits window|
+|![Exit](./Images/GUI/Exit_64x64.png)|Exit software|
 
 
 ***
@@ -33,7 +33,7 @@ After that, you can rename your files. You have two way to do it:
 
 After executed one of this operation, you will move to the rename grid where the software will do its work
 
-|![Rename grid](https://github.com/mrwinch/WebRenamer/blob/master/Images/RenanmeTest.png)|
+|![Rename grid](./Images/RenanmeTest.png)|
 |---|
 |**Rename grid**|
 
@@ -50,13 +50,13 @@ Software pass several step in order to rename a file: this step is showed using 
 
 |Icon|Meaning
 |:---:|---|
-|![Error](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|An error is occured during file renaming|
-|![Ok](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Renaming process completed successfully|
-|![Wait](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Renaming process in execution|
-|![Question](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|Retrieving information from server (data ID)|
-|![Undo](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|The original file name has been restored|
-|![Execute](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|~~Renaming operation executed~~|
-|![Attention](https://github.com/mrwinch/WebRenamer/blob/master/Images/GUI/Attention.png)|There's another file with the same name: the software will not rename the source file|
+|![Error](./Images/GUI/Attention.png)|An error is occured during file renaming|
+|![Ok](./Images/GUI/Attention.png)|Renaming process completed successfully|
+|![Wait](./Images/GUI/Attention.png)|Renaming process in execution|
+|![Question](./Images/GUI/Attention.png)|Retrieving information from server (data ID)|
+|![Undo](./Images/GUI/Attention.png)|The original file name has been restored|
+|![Execute](./Images/GUI/Attention.png)|~~Renaming operation executed~~|
+|![Attention](./Images/GUI/Attention.png)|There's another file with the same name: the software will not rename the source file|
 
 
 
