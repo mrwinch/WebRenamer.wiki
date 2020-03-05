@@ -4,7 +4,7 @@ WebRenamer can works in two modes: in TV Show mode, the software will search and
 In Film mode, WebRenamer will search and rename files that contain movies. The modes is clearly showed with different background color and different bottom right icon.[Go to How it works](#how-it-works)
 |TV Show mode|Film mode|
 |---|---|
-|![TV Show](https://github.com/mrwinch/WebRenamer/blob/master/Images/TVShowMode.png)|![Film](https://github.com/mrwinch/WebRenamer/blob/master/Images/FilmMode.png)|
+|![TV Show](./Images/TVShowMode.png)|![Film](./Images/FilmMode.png)|
 
 
 In both mode, software will show the same buttons: this buttons are enabled/disabled depending on the task executed. 
