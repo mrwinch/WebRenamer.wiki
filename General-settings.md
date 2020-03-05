@@ -17,4 +17,13 @@ This box allow you to select if create a debug file and what kind of information
  
   For a normal usage, "None" is a correct value for debug but for report information or any kind of other issue, a deeper debug must be selected
 
+* **Debug in multi files**: with this option, every session of WebRenamer is saved in a different file. You can choose multi files or single file
+* **Debug in single file**: a new debug file, is created every time the software is start
+* **Incremental debug**: selecting this option (enabled only when single debug file is selected), debug file is not created every time WebRenamer is started. In this way, in a single file, you have log of several session of the software
+
+### User interface
+In this box, you can choose several options regard software appearance and operations
+* **Remember last mode**: in this way, software will remember last mode choosen (TV mode or Film mode). Without this option, WebRenamer will start in Film mode
+* **Prefered language**: this box allow user to change language showed in user interface. This changes, will reflect also in language used by sources to rename files
+* **Automatic rename**: with this option, software will automatic rename files after found all necessary information. Without this option, user must rename files using [button](https://github.com/mrwinch/WebRenamer/wiki/Main-window#main-window-buttons) or popup menu.
 
