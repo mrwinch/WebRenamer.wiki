@@ -8,7 +8,7 @@
 * [General settings](https://github.com/mrwinch/WebRenamer/wiki/general-settings)
 * [Filename settings](https://github.com/mrwinch/WebRenamer/wiki/Filename-settings)
 * [Data Source](https://github.com/mrwinch/WebRenamer/wiki/Data-source)
-  * [Data Source Information](https://github.com/mrwinch/WebRenamer/wiki/Data-source-information)
+  * [Information](https://github.com/mrwinch/WebRenamer/wiki/Data-source-information)
   * [Preferences](https://github.com/mrwinch/WebRenamer/wiki/Preferences)
 * [Output name settings](https://github.com/mrwinch/WebRenamer/wiki/Output-Name-settings)
 * [Operation History](https://github.com/mrwinch/WebRenamer/wiki/Operation-History)
