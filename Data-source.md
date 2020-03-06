@@ -1,0 +1,1 @@
+This page will explain Data Source panel of configuration dialog.
