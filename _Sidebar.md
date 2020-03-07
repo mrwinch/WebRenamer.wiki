@@ -6,7 +6,7 @@
 ***
 **Configuration**
 * [General settings](https://github.com/mrwinch/WebRenamer/wiki/general-settings)
-* [Filename settings](https://github.com/mrwinch/WebRenamer/wiki/Filename-settings)
+* [File name settings](https://github.com/mrwinch/WebRenamer/wiki/File-name-settings)
 * [Data Source](https://github.com/mrwinch/WebRenamer/wiki/Data-source)
   * [Information](https://github.com/mrwinch/WebRenamer/wiki/Data-source-information)
   * [Preferences](https://github.com/mrwinch/WebRenamer/wiki/Preferences)
