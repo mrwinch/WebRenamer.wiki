@@ -1,1 +1,9 @@
-To do...
+Data sources require command list and operation to work. An operation, is a command to send to a server: it contains information the command to send and how answer are managed. A command list, is a group of operation that WebRenamer send to send in order to complete a task. 
+
+## Command lists
+Command lists are groups of operations necessary to complete a task: this version of WebRenamer, can manage three different type of command lists
+* **Authentication command list**: this command list is used to authenticate to a server but is not necessary for all servers
+* **Query candidate command lists**: this type of command list is used to execute a search in a server and retrieve an answer with all possible candidate for the search executed
+* **Query info command lists**: this type of command list is used to retrieve details about a TV Show
+
+## Operation
