@@ -8,7 +8,9 @@ This box allow user to manage how software manage parenthesys and brackets
 * **Ignore parenthesys**: selecting this option, text between parenthesys (and also parenthesys...) is ignored
 * **Ignore square brackets**: selecting this option, text between square brackets (and also brackets...) is ignored
 * **Ignore curly brackets**: selecting this option, text between curly brackets (and also brackets...) is ignored
-* **Ignore text after parenthesys/brackets**: selection this option, text after parenthesys/brackets (at the end of the files) is ignored
+* **Ignore text after parenthesys/brackets**: selection this option, text after parenthesys/brackets (at the end of 
+the files) is ignored
+* **Remove text after separator**: selection this option, text after separator ("-") will be ignored in searched
 
 ### Accepted extension
 Working in this box, you can decide if software renames only some file extension or it can rename every files
