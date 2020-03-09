@@ -7,3 +7,5 @@ Command lists are groups of operations necessary to complete a task: this versio
 * **Query info command lists**: this type of command list is used to retrieve details about a TV Show
 
 ## Operation
+Operations are the smallest units in the dialog between software and servers: an operation contain several information used to execute a command list. An operation manage several fields:
+* URL: this is the url where the software send an information (a message)
