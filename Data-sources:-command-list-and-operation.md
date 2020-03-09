@@ -8,4 +8,11 @@ Command lists are groups of operations necessary to complete a task: this versio
 
 ## Operation
 Operations are the smallest units in the dialog between software and servers: an operation contain several information used to execute a command list. An operation manage several fields:
-* URL: this is the url where the software send an information (a message)
+* **URL**: this is the url where the software send an information (a message). An URL, can contain one or more [parameters](https://github.com/mrwinch/WebRenamer/wiki/Data-sources:-introduction#parameters) used to send information to a server.
+* **Data**: this field contains additional information that can be necessary to send request to a server. In particular, this field can contain addition data send with POST method or [parametric headers](#parametric-headers) necessary to send a message. For more information, take a look to [data field and his format](#data-field-and-his-format)
+
+### Data field and his format
+
+
+### Parametric headers
+
