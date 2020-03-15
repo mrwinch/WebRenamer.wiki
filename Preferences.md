@@ -1,6 +1,6 @@
 Here, you will find an explanation of preferences of Data Source. Remember that preferences are available only for TV Show sources
 
-|![Source preferences](../Images/Preferences.png)|
+|![Source preferences](./Images/Preferences.png)|
 |---|
 |**Source preferences**|
 
