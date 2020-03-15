@@ -15,5 +15,5 @@
 
 ***
 **Source of data**
-* [Introduction](https://github.com/mrwinch/WebRenamer/wiki/Data-sources:-introduction)
+* [Introduction](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction)
 * [Command and operation](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation)
