@@ -11,7 +11,7 @@ Here a description of the fields:
 * **Auth. required**: if check, an authentication is required to retrieve information from the source. In this case, authentication command is required
 * **Prefered language**: favorite language to retrieve data
 * **Source type**: it can be TV Show or Movie source
-* **Use preferences**: if check, WebRenamer will remember the file you rename and next time you rename the same TV Show episode, will remember information for a faster seach of episodes data. <u>It works only for TV Show</u>.
+* **Use preferences**: if check, WebRenamer will remember the file you rename and next time you rename the same TV Show episode, will remember information for a faster seach of episodes data (see [preferences](https://github.com/mrwinch/WebRenamer/wiki/Preferences)). <u>It works only for TV Show</u>.
 
 ### Parameters
 This grid contains parameters used in comunication with server: for more information about parameter, read [parameters](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#parameters). Parameters, are organized with their name (Parameter column) and their value (Value column): to change one of them, simpley go in one row, select and then edit the contenent as you want. With the right buttons, you can add a parameter or remove it, after select one parameter.
