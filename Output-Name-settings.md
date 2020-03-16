@@ -24,3 +24,54 @@ Edit format can also be inserted using popup menu: selecting a value and its for
   </tbody>
 </table>
 
+Next table, will show all available values for TV Show: remember to put values between "<<...>>" otherwise WebRenamer will not recognize them.
+
+<table>
+  <thead>
+    <tr align=center>
+      <td><b>Value</b></td>
+      <td><b>Meaning</b></td>
+      <td><b>Possible combination</b></td>
+      <td><b>Result</b></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="5">Showname</td>
+      <td rowspan="5">Name of the TV Show</td>
+      <td>Showname as source</td>
+      <td>Same as data source</td>
+    </tr>
+    <tr>
+      <td>Uppercase</td>
+      <td>Name uppercase</td>
+    </tr>
+    <tr>
+      <td>Lowercase</td>
+      <td>Name lowercase</td>
+    </tr>
+    <tr>
+      <td>First letter uppercase</td>
+      <td>The first letter uppercase, lowercase all the other</td>
+    </tr>
+    <tr>
+      <td>First word letter uppercase</td>
+      <td>The first letter of each word uppercase, lowercase other letters</td>
+    </tr>
+    <tr>
+      <td rowspan="3">Season</td>
+      <td rowspan="3">Number of season</td>
+      <td>Season number</td>
+      <td>Number of season with zeros before</tr>
+    </tr>
+    <tr>
+      <td>Season in 2 digits</td>
+      <td>If season has less than 2 digits, a zero will be added</td>
+    </tr>
+    <tr>
+      <td>Season in 3 digits</td>
+      <td>If season has less than 3 digits, one or two zero will be added</td>
+    </tr>
+  </tbody>
+</table>
+
