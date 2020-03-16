@@ -43,7 +43,7 @@ Tabs contains this fields:
 
 As command, also operation can be tested: right mouse click on the operation panel, will show the popup menu with test function.
 
-|![Popup for test command list](../Images/TestOperation.png)|
+|![Popup for test command list](./Images/TestOperation.png)|
 |---|
 |Popup for test operation|
 
