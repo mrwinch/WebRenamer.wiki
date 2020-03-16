@@ -111,3 +111,5 @@ Next table, will show all available values for TV Show: remember to put values b
   </tbody>
 </table>
 
+### Film
+This box, will allow you to select how your film will be renamed: it is organized as TV Show box, with an edit for adding/modifing a new name format. 
