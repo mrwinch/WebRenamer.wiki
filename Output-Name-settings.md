@@ -5,7 +5,73 @@ This page will explain output name settings of configuration dialog
 |---|
 |**Output name settings window**|
 
-WebRenamer can rename TV Show and Film in different way: this section will explain how software can rename files. The panel is composed by two box: TVShow and Film name. This means that TVShow and Film can be renamed in different way and with different settings.
+WebRenamer can rename TV Show and Film in different way: this section will explain how software can rename files. The panel is composed by two box: TVShow and Film name. This means that TVShow and Film can be renamed in different way and with different settings. WebRenamer has some available values for renaming TV Show and Film: they are different between the two type of files and the table below show all available values. Remember, that this value must be written between "<< >>" otherwise WebRenamer will not recognize them: check paragraph about TV Show and Film for the available values.
 
 ### TV Show
-This box 
+This box, allow you to choose how TV show will be renamed: it contains an edit text (Name format), where user can insert a personal output format for TV Show. After complete, you can add to available name format, pushing the button Add on the right of panel: in this way, your format will add to the available and became also prefered output format. Instead, if you want to delete an output format, you have to use the button Remove always on the right.
+In the lower part of the box, you can see the available output format applied to an example TV Show: changing format from the combo box, you will see the result changing following the output format choose.
+Edit format can also be inserted using popup menu: selecting a value and its format, this will be added to current format so you haven't to write it.
+
+<table>
+  <tbody>
+    <tr>
+      <td><img src="./Images/Popup_1.png"></img></td> 
+      <td><img src="./Images/Popup_1.png"></img></td>
+    </tr>
+    <tr>
+      <td colspan="2"><b>Available popup for TV Show</b></td> 
+    </tr>
+  </tbody>
+</table>
+
+Next table, will show all available values for TV Show: remember to put values between "<<...>>" otherwise WebRenamer will not recognize them.
+
+<table>
+  <thead>
+    <tr align=center>
+      <td><b>Value</b></td>
+      <td><b>Meaning</b></td>
+      <td><b>Possible combination</b></td>
+      <td><b>Result</b></td>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="5">Showname</td>
+      <td rowspan="5">Name of the TV Show</td>
+      <td>Showname as source</td>
+      <td>Same as data source</td>
+    </tr>
+    <tr>
+      <td>Uppercase</td>
+      <td>Name uppercase</td>
+    </tr>
+    <tr>
+      <td>Lowercase</td>
+      <td>Name lowercase</td>
+    </tr>
+    <tr>
+      <td>First letter uppercase</td>
+      <td>The first letter uppercase, lowercase all the other</td>
+    </tr>
+    <tr>
+      <td>First word letter uppercase</td>
+      <td>The first letter of each word uppercase, lowercase other letters</td>
+    </tr>
+    <tr>
+      <td rowspan="3">Season</td>
+      <td rowspan="3">Number of season</td>
+      <td>Season number</td>
+      <td>Number of season with zeros before</tr>
+    </tr>
+    <tr>
+      <td>Season in 2 digits</td>
+      <td>If season has less than 2 digits, a zero will be added</td>
+    </tr>
+    <tr>
+      <td>Season in 3 digits</td>
+      <td>If season has less than 3 digits, one or two zero will be added</td>
+    </tr>
+  </tbody>
+</table>
+
