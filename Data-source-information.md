@@ -24,6 +24,14 @@ Regarding commands, this box contain two important fields:
 * **Name**: the name of command list
 * **Type**: type of command list
 
+A command list can test tested to check how it work: for do that, you have to activate popup menu (right mouse button in Command panel area) that will show the test command
+
+|![Popup for test command list](./Images/TestCommand.png)|
+|---|
+|Popup for test command list|
+
+After execution of the command, a windows will show command results.
+
 ## Operation
 This paragraph, will cover explanation about operations tab: for information about operation, see [operation](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation#operation). Operation, can be added or removed, using the bottom right buttons.
 Tabs contains this fields:
@@ -32,3 +40,11 @@ Tabs contains this fields:
 * **Answer manager**: instruction for WebRenamer on how answer must be managed
 * **Expected answer**: expected answer number (if 0, all answer will be accepted)
 * **Method**: method used for comunication with a server
+
+As command, also operation can be tested: right mouse click on the operation panel, will show the popup menu with test function.
+
+|![Popup for test command list](../Images/TestOperation.png)|
+|---|
+|Popup for test operation|
+
+As command list, after execution, a window will show server answer.
