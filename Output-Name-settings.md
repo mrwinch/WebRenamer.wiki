@@ -15,8 +15,8 @@ Edit format can also be inserted using popup menu: selecting a value and its for
 <table>
   <tbody>
     <tr>
-      <td><img src="./Images/Popup_1.png"></img></td> 
-      <td><img src="./Images/Popup_1.png"></img></td>
+      <td><img src="./Images/Popup_01.png"></img></td> 
+      <td><img src="./Images/Popup_02.png"></img></td>
     </tr>
     <tr>
       <td colspan="2"><b>Available popup for TV Show</b></td> 
