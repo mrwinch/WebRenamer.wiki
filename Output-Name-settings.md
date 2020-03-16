@@ -72,6 +72,42 @@ Next table, will show all available values for TV Show: remember to put values b
       <td>Season in 3 digits</td>
       <td>If season has less than 3 digits, one or two zero will be added</td>
     </tr>
+    <tr>
+      <td rowspan="3">Episode</td>
+      <td rowspan="3">Number of episode</td>
+      <td>Episode number</td>
+      <td>Number of episode with zeros before</tr>
+    </tr>
+    <tr>
+      <td>Episode in 2 digits</td>
+      <td>If episode has less than 2 digits, a zero will be added</td>
+    </tr>
+    <tr>
+      <td>Episode in 3 digits</td>
+      <td>If episode has less than 3 digits, one or two zero will be added</td>
+    </tr>
+    <tr>
+      <td rowspan="5">TV Show title</td>
+      <td rowspan="5">Title of the TV Show episode</td>
+      <td>Title as source</td>
+      <td>Same as data source</td>
+    </tr>
+    <tr>
+      <td>Uppercase</td>
+      <td>Title uppercase</td>
+    </tr>
+    <tr>
+      <td>Lowercase</td>
+      <td>Title lowercase</td>
+    </tr>
+    <tr>
+      <td>First letter uppercase</td>
+      <td>The first letter uppercase, lowercase all the other</td>
+    </tr>
+    <tr>
+      <td>First word letter uppercase</td>
+      <td>The first letter of each word uppercase, lowercase other letters</td>
+    </tr>
   </tbody>
 </table>
 
