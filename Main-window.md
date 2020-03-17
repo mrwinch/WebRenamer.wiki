@@ -43,6 +43,13 @@ As you can see, this grid will show some column: each column has a meaning
 * image/status column: this column show an icon for the status of renaming process about this row (for more details see [Icon status](#icon-status-for-files))
 * renamed file: show the final name for the file
 
+## Too many choices?
+A server can offer several choices for the same search: what should WebRenamer do? Well, it ask your help: a dialog will appear with the candidates for the search done
+|![Candidate](./Images/Candidate1.png)|![Candidate big](./Images/Candidate2.png)|
+|---|---|
+|**Search candidates**|**Bigger image of a candidate**|
+
+You can choose a candidate or refuse them with the button on the bottom of the window: if you refuse the candidates, WebRenamer will search with another data source if available or it show a dialog (if no other source is available). Some information about the candidate is showed for each ones: if move the mouse the candidates poster, the image became bigger so you can see better the candidates poster.
 
 ## Icon status for files
 Software pass several step in order to rename a file: this step is showed using an icon in the file row. Below, you will find the possible icons and an explanation about them
