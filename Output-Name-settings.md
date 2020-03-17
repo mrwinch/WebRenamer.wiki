@@ -112,4 +112,45 @@ Next table, will show all available values for TV Show: remember to put values b
 </table>
 
 ### Film
-This box, will allow you to select how your film will be renamed: it is organized as TV Show box, with an edit for adding/modifing a new name format. 
+This box, will allow you to select how your film will be renamed: it is organized as TV Show box, with an edit for adding a new name format. To delete an existing format, select it from combo box and then delete using the button on the right. 
+The lower part of this box, contain an example as TV Show box. Format can be written using popup menu: films value are different from TV Show. Refer to below popup and table for more information.
+
+|![Film format popup](./Images/Popup_03.png)|
+|---|
+|**Film format popup**|
+
+And next table will show available values and their meaning
+<table>
+  <thead>
+    <tr align=center>
+      <td><b>Value</b></td>
+      <td><b>Meaning</b></td>
+      <td><b>Possible combination</b></td>
+      <td><b>Result</b></td>
+    </tr>
+  </thead>
+  <tbody>
+     <tr>
+       <td rowspan="5">Movie name</td>
+       <td rowspan="5">Title of the movie</td>
+        <td>Title as source</td>
+        <td>Same as data source</td>
+     </tr>
+    <tr>
+      <td>Uppercase</td>
+      <td>Name uppercase</td>
+    </tr>
+    <tr>
+      <td>Lowercase</td>
+      <td>Name lowercase</td>
+    </tr>
+    <tr>
+      <td>First letter uppercase</td>
+      <td>The first letter uppercase, lowercase all the other</td>
+    </tr>
+    <tr>
+      <td>First word letter uppercase</td>
+      <td>The first letter of each word uppercase, lowercase other letters</td>
+    </tr>
+  </tbody>
+</table>
