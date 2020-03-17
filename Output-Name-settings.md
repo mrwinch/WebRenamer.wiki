@@ -34,6 +34,9 @@ Next table, will show all available values for TV Show: remember to put values b
 <table>
   <thead>
     <tr align=center>
+       <td colspan="4"><b>Values available for TV Show</b></td>
+    </tr>
+    <tr align=center>
       <td><b>Value</b></td>
       <td><b>Meaning</b></td>
       <td><b>Possible combination</b></td>
@@ -127,6 +130,9 @@ The lower part of this box, contain an example as TV Show box. Format can be wri
 And next table will show available values and their meaning
 <table>
   <thead>
+    <tr align=center>
+       <td colspan="4"><b>Values available for film</b></td>
+    </tr>
     <tr align=center>
       <td><b>Value</b></td>
       <td><b>Meaning</b></td>
