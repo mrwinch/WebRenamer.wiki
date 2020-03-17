@@ -1,0 +1,1 @@
+This page will cover the capabilities of the rename grid: after WebRenamer has created the name of your files, a popup 
