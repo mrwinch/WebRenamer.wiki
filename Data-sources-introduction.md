@@ -1,4 +1,16 @@
 WebRenamer use source of data to retrieve information about tv show and film. A source of data, is a group of information used to connect to a server, sending informations, retrieving answers and manage them. Details about informations send and answers received from/to a server, are maintained by a source of data: these details, can be organized and changed in the [Data source information panel](https://github.com/mrwinch/WebRenamer/wiki/Data-source-information).
 
 ## Parameters
-A data source, usually require some parameters to work: parameters are datas used for sending information to a server. For example, a server may require username/password in order to execute a search: these fields can be stored in two parameters. A parameter is composed by a name and a value: the name is an identifier used 
+A data source, usually require some parameters to work: parameters are datas used for sending information to a server. For example, a server may require username/password in order to execute a search: these fields can be stored in two parameters. <br>
+A parameter is composed by a name and a value: the name is an identifier used operations URL or data (see [Operations](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation#operation) and when software find a parameter name, will replace it with its value. Parameters name must be put between "<<...>>".<br>
+For example, you have to connect to a server with the following parameters
+
+|Name|Value|
+|---|---|
+|Username|Albert|
+|Password|Einstein|
+
+In the same example, the servers URL is this **`https://myserver.com/login?user=<<Username>>;pass=<<Password>>`**<br>
+WebRenamer will connect to the following URL: **`https://myserver.com/login?user=Albert;pass=Einstein`**<br>
+
+
