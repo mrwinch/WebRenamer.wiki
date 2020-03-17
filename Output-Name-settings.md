@@ -152,5 +152,17 @@ And next table will show available values and their meaning
       <td>First word letter uppercase</td>
       <td>The first letter of each word uppercase, lowercase other letters</td>
     </tr>
+    <tr>
+       <td>Year</td>
+       <td>Release year</td>
+       <td>Year</td>
+       <td>Release year</td>
+    </tr>
+    <tr>
+       <td>Disc number</td>
+       <td>Number of disc/DVD</td>
+       <td>DiscNumber</td>
+       <td>Number of disc</td>
+    </tr>
   </tbody>
 </table>
