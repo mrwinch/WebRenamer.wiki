@@ -2,6 +2,7 @@
 
 **User interface**
 * [Main window](https://github.com/mrwinch/WebRenamer/wiki/Main-window)
+* [Rename grid](https://github.com/mrwinch/WebRenamer/wiki/Rename-Grid)
 
 ***
 **[Configuration](https://github.com/mrwinch/WebRenamer/wiki/Configuration)**
