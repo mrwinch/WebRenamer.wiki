@@ -14,6 +14,7 @@
 * [Operation History](https://github.com/mrwinch/WebRenamer/wiki/Operation-History)
 
 ***
-**Source of data**
-* [Introduction](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction)
+**Appendixes**
+* [Introduction to data sources](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction)
 * [Command and operation](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation)
+* [Software translation](https://github.com/mrwinch/WebRenamer/wiki/Software-translation)
