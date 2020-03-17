@@ -5,7 +5,12 @@ This page will explain output name settings of configuration dialog
 |---|
 |**Output name settings window**|
 
-WebRenamer can rename TV Show and Film in different way: this section will explain how software can rename files. The panel is composed by two box: TVShow and Film name. This means that TVShow and Film can be renamed in different way and with different settings. WebRenamer has some available values for renaming TV Show and Film: they are different between the two type of files and the table below show all available values. Remember, that this value must be written between "<< >>" otherwise WebRenamer will not recognize them: check paragraph about TV Show and Film for the available values.
+WebRenamer can rename TV Show and Film in different way: this section will explain how software can rename files. The panel is composed by two box: TVShow and Film name. This means that TVShow and Film can be renamed in different way and with different settings. WebRenamer has some available values for renaming TV Show and Film: they are different between the two type of files and the table below show all available values. Read next paragraph for more details.
+
+### Values
+Analizing a TV Show or a film, WebRenamer can found some parameters that depends from input filename: for example, episode or season of a TV Show or release year of a film; title of a TV show/film is also a value. This elements change from a file to another and can be used for renaming a file: in WebRenamer, this element are called values.
+Values found in input file, can be used in output file: WebRenamer has some fixed values (different from TV Show and film), that can be used in different way (for example upper/lowercase, 2/3 fixed digits...) to obtain output file name. To recognize a value, it must be put between "<<" and ">>": for example, "\<\<Showname>>", "\<\<Moviename>>", "\<\<season>>"... 
+To see how many values are supported and how, please refer to the table at the end of next paragraph
 
 ### TV Show
 This box, allow you to choose how TV show will be renamed: it contains an edit text (Name format), where user can insert a personal output format for TV Show. After complete, you can add to available name format, pushing the button Add on the right of panel: in this way, your format will add to the available and became also prefered output format. Instead, if you want to delete an output format, you have to use the button Remove always on the right.
