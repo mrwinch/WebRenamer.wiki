@@ -13,4 +13,8 @@ For example, you have to connect to a server with the following parameters
 In the same example, the servers URL is this **`https://myserver.com/login?user=<<Username>>;pass=<<Password>>`**<br>
 WebRenamer will connect to the following URL: **`https://myserver.com/login?user=Albert;pass=Einstein`**<br>
 
+## Informations
+Data sources managed also informations: an information works like a parameter but works only for actual session. So, for example, a session token sent from a server is managed as an information.<br>
+Informations, are managed internally so user don't have access to informations.
+
 
