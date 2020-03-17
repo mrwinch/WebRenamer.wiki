@@ -4,7 +4,7 @@
 * [Main window](https://github.com/mrwinch/WebRenamer/wiki/Main-window)
 
 ***
-**Configuration**
+**[Configuration](https://github.com/mrwinch/WebRenamer/wiki/Configuration)**
 * [General settings](https://github.com/mrwinch/WebRenamer/wiki/general-settings)
 * [File name settings](https://github.com/mrwinch/WebRenamer/wiki/File-name-settings)
 * [Data Source](https://github.com/mrwinch/WebRenamer/wiki/Data-source)
