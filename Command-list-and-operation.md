@@ -15,7 +15,7 @@ Operations are the smallest units in the dialog between software and servers: an
 * **Method**: this field explain the method use to send information to a server
 
 ### Data field and his format
-Field 
+Data are additional information send to a server (with an URL) to obtain a certain answer 
 
 ### Parametric headers
 
