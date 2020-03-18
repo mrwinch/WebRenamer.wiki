@@ -8,16 +8,23 @@ Command lists (or simply commands) are groups of operations necessary to complet
 
 ## Operation
 Operations are the smallest units in the dialog between software and servers: an operation contain several information used to execute a command list. An operation manage several fields:
-* **URL**: this is the url where the software send an information (a message). An URL, can contain one or more [parameters](https://github.com/mrwinch/WebRenamer/wiki/Data-sources:-introduction#parameters) used to send information to a server.
-* **Data**: this field contains additional information that can be necessary to send request to a server. In particular, this field can contain addition data send with POST method or [parametric headers](#parametric-headers) necessary to send a message. For more information, take a look to [data field and his format](#data-field-and-his-format)
+* **URL**: this is the url where the software send an information (a message). An URL, can contain one or more [parameters](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#parameters) used to send information to a server.
+* **Data**: this field contains additional information that can be necessary to send request to a server. In particular, this field can contain additional data and/or [parameters](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#parameters) send with POST method or [parametric headers](#parametric-headers) necessary to send a message. For more information, take a look to [data field and his format](#data-field-and-his-format)
 * **Answer manager**: this field contains data on how answer must be analized from WebRenamer. For more information, read [Manage servers answers](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation/_edit#manage-servers-answer)
 * **Expected answer**: this field contain expected answer code from server. If answer code is different from this value, an error is generated: this field with value = 0, means that all answer are acceptable
 * **Method**: this field explain the method use to send information to a server
 
 ### Data field and his format
-Data are additional information send to a server (with an URL) to obtain a certain answer 
+Data are additional information send to a server (with an URL) to obtain a certain answer: it can be a fixed text or mix [parameters or information](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#parameters) and fixed text. Remember that parameter and information must be put between "<<...>>". A typical data field, is data for authentication to TheTVDB server<br>
+```JSON
+{"apikey": "<<apikey>>", "userkey": "<<userkey>>",  "username": "<<username>>"}
+```
+
+software will replace parameters name (text between "<<...>>") with their values before sending request to server.
 
 ### Parametric headers
+
+`%#Content-Type|application/json#%%#Accept|application/json#%{"apikey": "<<apikey>>", "userkey": "<<userkey>>",  "username": "<<username>>"}`
 
 
 ### Manage servers answer
