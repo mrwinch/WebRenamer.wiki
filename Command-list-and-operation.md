@@ -15,7 +15,7 @@ Operations are the smallest units in the dialog between software and servers: an
 * **Method**: this field explain the method use to send information to a server
 
 ### Data field and his format
-Data are additional information send to a server (with an URL) to obtain a certain answer: it can be a fixed text or mix [parameters or information](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#parameters) and fixed text. Remember that parameter and information must be put between "<<...>>". A typical data field, is data for authentication to TheTVDB server<br>
+Data are additional information send to a server (with an URL) to obtain a certain answer: it can be a fixed text or mix [parameters or information](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#parameters) and fixed text. Remember that parameter and information must be put between "<<...>>". A typical data field, is data for authentication to TheTVDB server (this is not the complete command)<br>
 ```JSON
 {"apikey": "<<apikey>>", "userkey": "<<userkey>>",  "username": "<<username>>"}
 ```
@@ -23,8 +23,30 @@ Data are additional information send to a server (with an URL) to obtain a certa
 software will replace parameters name (text between "<<...>>") with their values before sending request to server.
 
 ### Parametric headers
+A server may need particular header for correctly send an answer: WebRenamer allow user to add custom header in commands send. <br>
+Custom headers, can be added to Data field of an operation: a custom header is composed by a header name and a value. Name and value are separated by character "|": a pair of header name and value are surrounded by "%#...#%". For example, considering always TVDB authentication commands: full data field is this
+```
+`%#Content-Type|application/json#%%#Accept|application/json#%
+{"apikey": "<<apikey>>", "userkey": "<<userkey>>",  "username": "<<username>>"}`
+```
+Second part of the command has been explained in the above paragraph ([Data field and its format](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation/_edit#data-field-and-his-format)). Here, we consider the first part: it's composed by 2 custom header and the table below will show them in details
 
-`%#Content-Type|application/json#%%#Accept|application/json#%{"apikey": "<<apikey>>", "userkey": "<<userkey>>",  "username": "<<username>>"}`
-
+<table>
+  <tr>
+    <td colspan="2" align=center><b>Custom header</b></td>
+  </tr>
+  <tr>
+    <td><b>Header name</b></td>
+    <td><b>Header value</b></td>
+  </tr>
+  <tr>
+    <td>Content-Type</td>
+    <td>application/json</td>
+  </tr>
+  <tr>
+    <td>Accept</td>
+    <td>application/json</td>
+  </tr>
+</table>
 
 ### Manage servers answer
