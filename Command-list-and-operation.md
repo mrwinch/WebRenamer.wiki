@@ -14,7 +14,7 @@ Operations are the smallest units in the dialog between software and servers: an
 * **Expected answer**: this field contain expected answer code from server. If answer code is different from this value, an error is generated: this field with value = 0, means that all answer are acceptable
 * **Method**: this field explain the method use to send information to a server
 
-### Data field and his format
+### Data field and its format
 Data are additional information send to a server (with an URL) to obtain a certain answer: it can be a fixed text or mix [parameters or information](https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#parameters) and fixed text. Remember that parameter and information must be put between "<<...>>". A typical data field, is data for authentication to TheTVDB server (this is not the complete command)<br>
 ```JSON
 {"apikey": "<<apikey>>", "userkey": "<<userkey>>",  "username": "<<username>>"}
@@ -29,7 +29,7 @@ Custom headers, can be added to Data field of an operation: a custom header is c
 `%#Content-Type|application/json#%%#Accept|application/json#%
 {"apikey": "<<apikey>>", "userkey": "<<userkey>>",  "username": "<<username>>"}`
 ```
-Second part of the command has been explained in the above paragraph ([Data field and its format](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation/_edit#data-field-and-his-format)). Here, we consider the first part: it's composed by 2 custom header and the table below will show them in details
+Second part of the command has been explained in the above paragraph ([Data field and its format](https://github.com/mrwinch/WebRenamer/wiki/Command-list-and-operation/_edit#data-field-and-its-format)). Here, we consider the first part: it's composed by 2 custom header and the table below will show them in details
 
 <table>
   <tr>
@@ -48,5 +48,7 @@ Second part of the command has been explained in the above paragraph ([Data fiel
     <td>application/json</td>
   </tr>
 </table>
+
+Parametric headers can contain also parameter or information: for an example, take a look to TVDB operation queries.
 
 ### Manage servers answer
