@@ -1,5 +1,6 @@
 WebRenamer use source of data to retrieve information about tv show and film. Usually, users don't have to care about them: anyway, if you want, you can implement your own source of data to grab information from a certain server.<br>
-A source of data, is a group of information used to connect to a server, sending informations, retrieving answers and manage them. Details about informations send and answers received from/to a server, are maintained by a source of data: these details, can be organized and changed in the [Data source information panel](https://github.com/mrwinch/WebRenamer/wiki/Data-source-information).
+A source of data, is a group of information used to connect to a server, sending informations, retrieving answers and manage them. Details about informations send and answers received from/to a server, are maintained by a source of data: these details, can be organized and changed in the [Data source information panel](https://github.com/mrwinch/WebRenamer/wiki/Data-source-information).<br>
+All information about data sources are save in xml file grabber.xml.
 
 ## Parameters
 A data source, usually require some parameters to work: parameters are datas used for sending information to a server. For example, a server may require username/password in order to execute a search: these fields can be stored in two parameters. <br>
