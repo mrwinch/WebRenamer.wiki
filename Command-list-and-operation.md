@@ -52,3 +52,4 @@ Second part of the command has been explained in the above paragraph ([Data fiel
 Parametric headers can contain also parameter or information: for an example, take a look to TVDB operation queries.
 
 ### Manage servers answer
+Probably, this is the most important part of operation: using this field (Answer Manager), WebRenamer will manage servers answer and retrieve information from them. At the moment, WebRenamer can manage two type of answer format: JSON (for example TVDB and TheMovieDB) and XML (AniDB) format. In future, software will be able to analize also HTML page and answer.
