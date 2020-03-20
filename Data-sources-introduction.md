@@ -16,7 +16,7 @@ In the same example, the servers URL is this **`https://myserver.com/login?user=
 WebRenamer will connect to the following URL: **`https://myserver.com/login?user=Albert;pass=Einstein`**<br>
 
 ## Informations
-Data sources managed also informations: an information works like a parameter but works only for actual session. So, for example, a session token sent from a server is managed as an information.<br>
+Data sources managed also informations: an information works like a parameter but works only for actual session. Usuallly, an information are lost (or changed) after software restart. So, for example, a session token sent from a server is managed as an information.<br>
 Informations, are managed internally so user don't have access to information.
 
 ## Command lists and operations
