@@ -79,3 +79,33 @@ an answer manager like above, will create two element as table below show
       <td>episodeName</td>
   </tr>
 </table>
+
+WebRenamer can manage different elements name: JSON and XML elements, so table below will show all accepted elements.
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="2"><b>JSON answers elements</b></td>
+    </tr>
+  </thead>
+    <tr>
+      <td><b>Element</b></td>
+      <td><b>Meaning</b></td>
+    </tr>
+    <tr>
+      <td>SAVE_INFORMATION</td>
+      <td>Save the value as an information (see <a href="https://github.com/mrwinch/WebRenamer/wiki/Data-sources-introduction#informations">Information</a>)</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_ID</td>
+      <td>Name of element with data organized as an array</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_TITLE_ID</td>
+      <td>Name of element with title of a candidate</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_SHOW_ID</td>
+      <td>Name of element with ID of a candidate (only TV Show)</td>    
+    </tr>
+</table>
