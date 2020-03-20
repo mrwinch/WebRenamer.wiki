@@ -33,7 +33,7 @@ Second part of the command has been explained in the above paragraph ([Data fiel
 
 <table>
   <tr>
-    <td colspan="2" align=center><b>Custom header</b></td>
+    <td colspan="2" align=center><b>Custom headers</b></td>
   </tr>
   <tr>
     <td><b>Header name</b></td>
@@ -52,4 +52,30 @@ Second part of the command has been explained in the above paragraph ([Data fiel
 Parametric headers can contain also parameter or information: for an example, take a look to TVDB operation queries.
 
 ### Manage servers answer
-Probably, this is the most important part of operation: using this field (Answer Manager), WebRenamer will manage servers answer and retrieve information from them. At the moment, WebRenamer can manage two type of answer format: JSON (for example TVDB and TheMovieDB) and XML (AniDB) format. In future, software will be able to analize also HTML page and answer.
+Probably, this is the most important part of operation: using this field (Answer Manager), WebRenamer will manage servers answer and retrieve information from them. At the moment, WebRenamer can manage two type of answer format: JSON (for example TVDB and TheMovieDB) and XML (AniDB) format. In future, software will be able to analize also HTML page.
+This field is organized in pairs of name=value separated by a semicolon: value are considerated as string.
+For example,<br> 
+
+`ARRAY_ID=data;ARRAY_SHOW_NAME_ID=episodeName`
+
+an answer manager like above, will create two element as table below show
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="2" align=center><b>Elements</b></td>
+    </tr>
+  </thead>
+  <tr>
+      <td><b>Element name</b></td>
+      <td><b>Element value</b></td>
+  </tr>
+  <tr>
+      <td>ARRAY_ID</td>
+      <td>data</td>
+  </tr>
+  <tr>
+      <td>ARRAY_SHOW_NAME_ID</td>
+      <td>episodeName</td>
+  </tr>
+</table>
