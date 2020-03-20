@@ -85,7 +85,7 @@ WebRenamer can manage different elements name: JSON and XML elements, so table b
 <table>
   <thead>
     <tr>
-      <td colspan="2"><b>JSON answers elements</b></td>
+      <td colspan="2" align=center><b>JSON answers elements</b></td>
     </tr>
   </thead>
     <tr>
@@ -107,5 +107,67 @@ WebRenamer can manage different elements name: JSON and XML elements, so table b
     <tr>
       <td>ARRAY_SHOW_ID</td>
       <td>Name of element with ID of a candidate (only TV Show)</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_MOVIE_ID</td>
+      <td>Name of element with ID of a candidate (only Film)</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_SUMMARY_ID</td>
+      <td>Name of element with summary of a candidate</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_AERIAL_ID</td>
+      <td>Name of element with of TV Show aerials date</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_POSTER_ID</td>
+      <td>Name of element with poster URL</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_SHOW_NAME_ID</td>
+      <td>Name of element with episode title</td>    
+    </tr>
+    <tr>
+      <td>ROOT_POSTER</td>
+      <td>Name of element with URL prefix of posters</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_MOVIE_NAME_ID</td>
+      <td>Name of element with film title</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_RELEASE_ID</td>
+      <td>Name of element with film release date</td>    
+    </tr>
+</table>
+
+At the moment, XML support is limited to AniDB answers.
+
+<table>
+  <thead>
+    <tr>
+      <td colspan="2" align=center><b>XML Answer element</b></td>
+    </tr>
+  </thead>
+  <tr>
+    <td><b>Element</b></td>
+    <td><b>Meaning</b></td>
+  </tr>
+    <tr>
+      <td>ARRAY_ID</td>
+      <td>Name of element with data organized as an array</td>    
+    </tr>
+    <tr>
+      <td>ARRAY_SHOW_ID</td>
+      <td>Name of element with ID of a candidate (only TV Show)</td>    
+    </tr>
+    <tr>
+      <td>SHOW_TITLE</td>
+      <td>Name of element with name of a candidate (only TV Show)</td>    
+    </tr>
+    <tr>
+      <td>SHOW_EPISODE_ID</td>
+      <td>Name of element with array of episode title</td>    
     </tr>
 </table>
